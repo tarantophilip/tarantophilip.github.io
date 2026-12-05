@@ -1,6 +1,6 @@
 ---
 name: "Tom Holden-Dye"
-role: "EPSRC Postdoctoral Pathways"
+role: "EPSRC Postdoctoral Pathways Fellow"
 avatar: assets/img/thd_pic.jpg
 email: tom.holden-dye@manchester.ac.uk
 ---
