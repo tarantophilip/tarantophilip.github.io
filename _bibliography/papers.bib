@@ -1,6 +1,115 @@
 ---
 ---
 
+@misc{taira2026qdod,
+title = {{Quantum Dynamics of Dynamics}},
+  author = {Takano Taira and Hiroyasu Tajima and Philip Taranto},
+  year = {2026},
+abstract = {Quantum channels (in discrete time) and Gorini--Kossakowski--Sudarshan--Lindblad (GKSL) master equations (in continuous time) are the central tools of open quantum systems, but they rest on memoryless approximations (Born, Markov, secular) that fail in many physically relevant settings, most notably non-Markovian dynamics. There, tracking the state alone is insufficient: interventions at intermediate times disturb the environment, so multi-time correlations carry physical information that the state evolution cannot capture. The framework of higher-order quantum operations addresses this by treating controllable operations as \textit{inputs} to a process that maps operations to operations, so that the primitive object is a quantum \textit{dynamics} rather than a quantum \textit{state}. Here, we derive the most general continuous-time, CP-divisible evolution of such an object, the \textit{quantum comb master equation} (QCME), which governs the quantum ``dynamics of dynamics''. Its GKSL-like generator includes encoder--decoder correlation terms coupling distinct temporal interventions. A generalized Born--Markov coarse-graining derivation identifies microscopic conditions for this structure. The QCME yields time-local evolution equations for two-time correlators beyond reduced-state dynamics and extends to more times. We show correlations between Schr"odinger- and Heisenberg-picture evolutions inaccessible to independent GKSL equations, describe quantum-channel evolution motivated by process tomography, and obtain time-local equations for linear response functions and OTOCs under environmental influences. },
+  archivePrefix={arXiv},
+  eprint={2611.19265},
+  primaryClass={quant-ph},
+  %pdf = {},   
+  preview = {taira2026qdod.jpg},
+  selected = {true}
+}
+
+@misc{beyer2026observation,
+title = {{Observation of Genuine Multi-Time Quantum Memory}},
+  author = {Konstantin Beyer and Valentin Link and Surihan Sean Borjigin and Qian Cao and Orion Lee and Kater Murch and Igor Pikovski and Philip Taranto},
+  year = {2026},
+abstract = {Non-Markovian dynamics in open quantum systems arise from memory effects in the environment. Crucially,
+this memory can often be explained classically and does not require the storage of quantum information. The
+presence of genuine quantum memory can be certified by existing criteria that compare the evolution of the system
+at two different times. We show that quantum memory can remain hidden from all such pairwise tests and become
+detectable only when three or more times are considered jointly. We derive an analytical three-time witness and
+use it to certify quantum memory in a minimal qubit example in which every pair of times has a classical-memory
+explanation, thus establishing a strict hierarchy of quantum memory effects. Genuine multi-time quantum memory
+does not rely on fine-tuned time-dependent Hamiltonians or gate-based evolution. We experimentally demonstrate
+the hierarchy of quantum memory in a time-continuous realization on a superconducting-qubit platform with
+time-independent couplings.},
+  archivePrefix={arXiv},
+  eprint={2611.17268},
+  primaryClass={quant-ph},
+  %pdf = {},   
+  preview = {beyer2026observation.jpg},
+  selected = {true}
+}
+
+@misc{arihara2026exponential,
+title = {{An exponential query advantage in learning a channel property from access to a
+Stinespring dilation unitary and its inverse}},
+  author = {Manaki Arihara and Satoshi Yoshida and Natsuto Isogai and Philip Taranto and Mio Murao},
+  year = {2026},
+abstract = {NWe show that access to an unknown Stinespring dilation unitary and its inverse can provide an
+exponential query advantage over black-box channel access and even over forward-only access to
+the dilation unitary in estimating an intrinsic property of the channel. The task is to estimate how
+close an unknown channel is to the set of unitary channels, as quantified by the optimal average
+gate fidelity (OAGF), defined as the average gate fidelity maximized over all unitary channels. For
+sufficiently small constant additive error, we estimate OAGF using O(1) queries to a Stinespring
+dilation unitary and its inverse in total, whereas both forward Stinespring dilation unitary access
+and black-box channel access require Ω(√d) queries in the worst case, where d is the system
+dimension. Moreover, under standard computational and cryptographic assumptions, we establish a
+computational advantage of forward and inverse access to the dilation unitary over classical algorithms
+and quantum algorithms with forward-only dilation unitary access. Our results identify the ability
+to reverse joint system–environment evolution as a resource for efficiently learning properties of the
+reduced quantum channel.},
+  archivePrefix={arXiv},
+  eprint={2609.40001},
+  primaryClass={quant-ph},
+  %pdf = {},   
+  preview = {arihara2026exponential.jpg},
+  selected = {false}
+}
+
+@article{taranto2026hoqo,
+  title = {{A Guide to Higher-Order Quantum Operations}},
+  author = {Taranto, Philip and Milz, Simon and Murao, Mio and Quintino, Marco T{\'u}lio and Modi, Kavan},
+  journal = {PRX Quantum},
+  volume = {7},
+  issue = {4},
+  pages = {042001},
+  numpages = {128},
+  year = {2026},
+  month = {Nov},
+  publisher = {American Physical Society},
+  doi = {10.1103/92c4-g7qs},
+  url = {https://link.aps.org/doi/10.1103/92c4-g7qs},
+  abstract = {An operational description of quantum phenomena concerns developing models that describe experimentally observed behaviour. Higher-order quantum operations that transform quantum operations are fundamental to modern quantum theory, extending beyond basic state preparations, evolutions, and measurements described by the Born rule. These operations naturally emerge in quantum circuit architectures, correlated open dynamics, and investigations of quantum causality, to name but a few fields of application. This Review Article provides both a pedagogical introduction to the framework of higher-order quantum operations and a comprehensive survey of current literature, illustrated through physical examples. We conclude by identifying open problems and future research directions in this rapidly evolving field.},
+  archivePrefix={arXiv},
+  eprint={2503.09693},
+  primaryClass={quant-ph},
+  %pdf = {},   
+  preview = {taranto2025hoqo.jpg},
+  selected = {true}
+}
+
+@article{niwa2026singular,
+  title = {Singular value transformation for unknown quantum channels},
+  author = {Niwa, Ryotaro and Rossi, Zane Marius and Taranto, Philip and Murao, Mio},
+  journal = {Phys. Rev. A},
+  volume = {114},
+  issue = {3},
+  pages = {L030401},
+  numpages = {6},
+  year = {2026},
+  month = {Sep},
+  publisher = {American Physical Society},
+  doi = {10.1103/321q-k5dh},
+  url = {https://link.aps.org/doi/10.1103/321q-k5dh},
+abstract = {Given the ability to apply an unknown quantum channel acting on a $d$-dimensional system, we develop a quantum algorithm for transforming its singular values. 
+The spectrum of a quantum channel as a superoperator is naturally tied to its Liouville representation, which is in general non-Hermitian. 
+Our key contribution is an approximate block-encoding scheme for this representation in a Hermitized form, given only \emph{black-box access} to the channel; this immediately allows us to apply polynomial transformations to the channel's singular values by quantum singular value transformation (QSVT). 
+We then demonstrate an $O(d^3/\delta)$ upper bound and an $\Omega(d/\delta)$ lower bound for the query complexity of constructing a quantum channel that is $\delta$-close in diamond norm to a block-encoding of the Hermitized Liouville representation. 
+We show our method applies practically to the problem of learning the $q$-th singular value moments of unknown quantum channels for arbitrary $q>2, q\in \mathbb{R}$, which has implications for testing if a quantum channel is entanglement breaking. },
+  archivePrefix={arXiv},
+  eprint={2506.24112},
+  primaryClass={quant-ph},
+  %pdf = {},   
+  preview = {niwa2025singular.jpg},
+  selected = {false}
+}
+
 @article{bavaresco2025simulating,
   author = {Jessica Bavaresco and Hl\'er Kristj\'ansson and Mio Murao and Tatsuki Odake and Marco T\'ulio Quintino and Philip Taranto and Satoshi Yoshida},
   journal = {Nat. Commun.}, 
@@ -18,48 +127,6 @@
   selected = {true}
 }
 
-@misc{niwa2025singular,
-  author = {Ryotaro Niwa and Zane Marius Rossi and Philip Taranto and Mio Murao},
-  journal = {}, 
-  number = {},
-  pages = {},
-  publisher = {},
-  title = {{Singular value transformation for unknown quantum channels}},
-  volume = {},
-  month = {},
-  year = {2025},
-  abstract = {Given the ability to apply an unknown quantum channel acting on a $d$-dimensional system, we develop a quantum algorithm for transforming its singular values. 
-The spectrum of a quantum channel as a superoperator is naturally tied to its Liouville representation, which is in general non-Hermitian. 
-Our key contribution is an approximate block-encoding scheme for this representation in a Hermitized form, given only \emph{black-box access} to the channel; this immediately allows us to apply polynomial transformations to the channel's singular values by quantum singular value transformation (QSVT). 
-We then demonstrate an $O(d^3/\delta)$ upper bound and an $\Omega(d/\delta)$ lower bound for the query complexity of constructing a quantum channel that is $\delta$-close in diamond norm to a block-encoding of the Hermitized Liouville representation. 
-We show our method applies practically to the problem of learning the $q$-th singular value moments of unknown quantum channels for arbitrary $q>2, q\in \mathbb{R}$, which has implications for testing if a quantum channel is entanglement breaking. },
-  archivePrefix={arXiv},
-  eprint={2506.24112},
-  primaryClass={quant-ph},
-  %pdf = {},   
-  preview = {niwa2025singular.jpg},
-  selected = {false}
-}
-
-@misc{taranto2025hoqo,
-  author = {Philip Taranto and Simon Milz and Mio Murao and Marco Túlio Quintino and Kavan Modi},
-  journal = {}, 
-  number = {},
-  pages = {},
-  publisher = {},
-  title = {{Higher-Order Quantum Operations}},
-  volume = {},
-  month = {},
-  year = {2025},
-  abstract = {An operational description of quantum phenomena concerns developing models that describe experimentally observed behaviour. Higher-order quantum operations that transform quantum operations are fundamental to modern quantum theory, extending beyond basic state preparations, evolutions, and measurements described by the Born rule. These operations naturally emerge in quantum circuit architectures, correlated open dynamics, and investigations of quantum causality, to name but a few fields of application. This Review Article provides both a pedagogical introduction to the framework of higher-order quantum operations and a comprehensive survey of current literature, illustrated through physical examples. We conclude by identifying open problems and future research directions in this rapidly evolving field.},
-  archivePrefix={arXiv},
-  eprint={2503.09693},
-  primaryClass={quant-ph},
-  %pdf = {},   
-  preview = {taranto2025hoqo.jpg},
-  selected = {true}
-}
-
 @article{taranto2025efficiently,
   author = {Philip Taranto and Patryk Lipka-Bartosik and Nayeli A. Rodríguez-Briones and Martí Perarnau-Llobet and Nicolai Friis and Marcus Huber and Pharnam Bakhshinezhad},
   journal = {Phys. Rev. Lett.}, 
@@ -74,13 +141,13 @@ We show our method applies practically to the problem of learning the $q$-th sin
   primaryClass={quant-ph},
   %pdf = {},   
   preview = {taranto2025efficiently.jpg},
-  selected = {true}
+  selected = {false}
 }
 
 @article{odake2025robust,
   author = {Tatsuki Odake and Philip Taranto and Nobuyuki Yoshioka and Toshinari Itoko and Kunal Sharma and Antonio Mezzacapo and Mio Murao},
   title = {{Robust Error Accumulation Suppression for Quantum Circuits}},
-  journal = {Phys. Rev. Research},
+  journal = {Phys. Rev. Res.},
   volume = {7},
   issue = {},
   pages = {033029},
@@ -149,7 +216,7 @@ We show our method applies practically to the problem of learning the $q$-th sin
     primaryClass={quant-ph},
     %pdf = {},   
     preview = {taranto2023hidden.jpg},
-    selected = {true}
+    selected = {false}
 }
 
 @article{taranto2023landauer,
