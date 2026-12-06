@@ -2,7 +2,7 @@
 layout: about
 title: Home
 permalink: /
-description: Lecturer | <a href='https://theory.physics.manchester.ac.uk/groups/index.php/home/groups/manqs/'>Manchester Quantum Systems Group</a> | The University of Manchester | Manchester, UK <br>
+description: Lecturer | Manchester Quantum Systems Group | The University of Manchester | Manchester, UK <br>
 
 
 profile:
@@ -21,9 +21,9 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Hey there 👋 I'm Philip Taranto, a Lecturer (Assistant Professor) at [The University of Manchester](https://www.manchester.ac.uk/), co-leading the [Manchester Quantum Systems (ManQS)](https://theory.physics.manchester.ac.uk/groups/index.php/home/groups/manqs/) group. I've always been drawn to questions that sit at the edges of what we think we understand — which is probably why I ended up in quantum physics!
+Hey there 👋 I'm Philip Taranto, a Lecturer (Assistant Professor) at [The University of Manchester](https://www.manchester.ac.uk/), co-leading the Manchester Quantum Systems (ManQS) group. I've always been drawn to questions that sit at the edges of what we think we understand and question the very nature of understanding itself...
 
-"Complexity" is one of those ideas that shows up everywhere: in weather patterns, social dynamics, biochemical reactions. These systems are fascinating precisely because they're so difficult to characterise — and yet, if you could model them perfectly, the payoff would be huge... imagine being able to predict a coin toss at a casino! While that's a classical example, the same spirit of complexity carries over into the quantum world, albeit ultimately manifesting differently. My research explores what quantum complexity actually means and how it can harnessed — spanning everything from the foundations of information theory to practical paradigms for next-generation quantum computation and communication.
+"Complexity" is one of those ideas that shows up everywhere: in weather patterns, social dynamics, biochemical reactions. These systems are fascinating precisely because they're so difficult to characterise — and yet, if you could model them perfectly, the payoff would be huge... imagine being able to predict a coin toss at a casino! While that's a classical example, the same spirit of complexity carries over into the quantum world, albeit ultimately manifesting differently. My research explores what quantum complexity actually means and how it can harnessed — spanning everything from the foundations of quantum information theory and its ultimate limitations, to practical paradigms for next-generation quantum computation and communication.
 
 Right now I'm lucky enough to be co-leading a [UK-Japan quantum technologies](https://www.ukri.org/opportunity/japan-uk-joint-call-for-quantum-technologies-for-innovation/) project on "Distributed and Secure Quantum Computation"; leading a [Leverhulme Research Project](https://www.leverhulme.ac.uk/research-project-grants/) on the "Geometry of Higher-order Quantum Operations" (with Harry Miller, UoM); and collaborating with Kyushu University (Japan) through a [Royal Society International Collaboration Award](https://royalsociety.org/grants/international-collaboration-awards-ispf/).
 
